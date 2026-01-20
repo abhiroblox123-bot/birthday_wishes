@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>🎉 Happy Birthday 🎂</title>
+
+<style>
+  body {
+    margin: 0;
+    overflow: hidden;
+    height: 100vh;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+  }
+
+  .card {
+    background: rgba(0,0,0,0.35);
+    padding: 40px;
+    border-radius: 25px;
+    z-index: 2;
+    animation: zoomIn 1.2s ease;
+  }
+
+  h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+  }
+
+  p {
+    font-size: 1.3em;
+    margin: 8px 0;
+  }
+
+  button {
+    margin-top: 20px;
+    padding: 12px 30px;
+    font-size: 1em;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    background: #ffeb3b;
+    color: #333;
+    font-weight: bold;
+  }
+
+  button:hover {
+    background: #fff59d;
+  }
+
+  /* Balloons */
+  .balloon {
+    position: absolute;
+    bottom: -150px;
+    font-size: 3rem;
+    animation: floatUp linear infinite;
+  }
+
+  @keyframes floatUp {
+    from { transform: translateY(0); }
+    to { transform: translateY(-120vh); }
+  }
+
+  @keyframes zoomIn {
+    from { transform: scale(0.4); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+  }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>🎂 Happy Birthday! 🎉</h1>
+  <p>💖 May your life be filled with happiness</p>
+  <p>🎁 May all your dreams come true</p>
+  <p>✨ Keep smiling and shining 😄</p>
+  <button onclick="wish()">🎊 Click for Wish 🎊</button>
+</div>
+
+<!-- Balloons -->
+<div class="balloon" style="left:10
